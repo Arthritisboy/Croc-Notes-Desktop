@@ -1,6 +1,6 @@
 # 🐊 Croc Notes Desktop
 
-A powerful, offline-first modular journaling app for Windows desktop (and Android planned) with rich text editing, timers, and system tray integration. Organize your thoughts like never before!
+A powerful, offline-first modular journaling app for Windows desktop and Android with rich text editing, timers, and system tray integration. Organize your thoughts like never before!
 
 ![Croc Notes Banner](https://github.com/Arthritisboy/Croc-Notes-Releases/blob/main/pics/crocnotes.png)
 
