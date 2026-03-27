@@ -2,7 +2,7 @@
 
 A powerful, offline-first modular journaling app for Windows desktop (and Android planned) with rich text editing, timers, and system tray integration. Organize your thoughts like never before!
 
-![Croc Notes Banner]()
+![Croc Notes Banner](https://github.com/Arthritisboy/Croc-Notes-Releases/blob/main/pics/crocnotes.png)
 
 ## ✨ Features
 
@@ -63,24 +63,24 @@ A powerful, offline-first modular journaling app for Windows desktop (and Androi
 
 ### Main Interface
 
-![Main Interface]()
+![Main Interface](https://github.com/Arthritisboy/Croc-Notes-Releases/blob/main/pics/main.png)
 _Three-grid layout with categories sidebar_
 
 ### Timer System
 
-![Timer System]()
+![Timer System](https://github.com/Arthritisboy/Croc-Notes-Releases/blob/main/pics/timer.png)
 _Timer items with countdown and alarm setup_
 
 ### Settings
 
-![Settings]()
+![Settings](https://github.com/Arthritisboy/Croc-Notes-Releases/blob/main/pics/settings.png)
 _Automatic Windows Startup and Import/Export database_
 
 ## 🚀 Installation
 
 ### Windows (Portable ZIP)
 
-1. Download the latest `CrocNotes.zip` from [Releases](https://github.com/Arthritisboy/Croc-Notes-Desktop/releases)
+1. Download the latest `CrocNotes.zip` from [Releases](https://github.com/Arthritisboy/Croc-Notes-Releases/releases)
 2. Extract to any folder
 3. Run `croc_notes.exe`
 
